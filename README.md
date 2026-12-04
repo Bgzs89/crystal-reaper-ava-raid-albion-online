@@ -4,6 +4,7 @@ An **X-Mouse Button Control (XMBC)** profile for Albion Online.
 
 ## Contents
 
+- Use this for ava raid using Crystal Reaper so you can chill while doing ava raid xD
 - `Albion Online Client.xmbcs` — XMBC profile for `albion-online.exe`
 
 ## Importing the Profile
