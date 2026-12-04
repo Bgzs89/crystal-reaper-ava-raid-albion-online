@@ -19,7 +19,3 @@ An **X-Mouse Button Control (XMBC)** profile for Albion Online.
 Use this profile as a button-remapping reference. Perform inputs manually, maintain proper positioning, wait for cooldowns, and prioritize targets according to the raid mechanics.
 
 > Check Albion Online's Terms of Service before using any remapping or input-sequence feature. Automated features or macros may be prohibited and could result in account sanctions. Use this profile only when permitted by the official rules.
-
-## License
-
-MIT
